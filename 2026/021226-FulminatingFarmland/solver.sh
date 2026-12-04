@@ -20,7 +20,7 @@ echo "<: ......ROBOT PROGRAM: $file...... :>"
 
 echo "Robot starting state..."
 echo  "$current - ${wps[$current]}"
-echo 
+echo
 
 function computeDistance(){
     local curr=$1
